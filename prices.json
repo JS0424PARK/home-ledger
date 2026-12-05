@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T16:10:47.688Z",
+ "updated": "2026-12-05T16:28:31.942Z",
  "fx": {
   "USDKRW": {
-   "price": 1318.9,
+   "price": 1320,
    "date": "2026-12-04"
   }
  },
@@ -37,10 +37,10 @@
   },
   "GOOGL": {
    "name": "알파벳 Class A",
-   "price": 291.71,
+   "price": 285.39,
    "currency": "USD",
-   "date": "2026-12-03",
-   "chgPct": 0.03
+   "date": "2026-12-04",
+   "chgPct": -2.17
   }
  },
  "divs": {
@@ -81,7 +81,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   "379810": {
    "currency": "KRW",
@@ -116,7 +116,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   "458730": {
    "currency": "KRW",
@@ -215,7 +215,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   "480040": {
    "currency": "KRW",
@@ -314,7 +314,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   "GOOGL": {
    "currency": "USD",
@@ -353,7 +353,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   }
  },
  "monthEnd": {
@@ -447,11 +447,11 @@
     "379810": "2026-12-04",
     "458730": "2026-12-04",
     "480040": "2026-12-04",
-    "GOOGL": "2026-12-03",
+    "GOOGL": "2026-12-04",
     "USDKRW": "2026-12-04"
    },
-   "GOOGL": 291.71,
-   "USDKRW": 1318.9
+   "GOOGL": 285.39,
+   "USDKRW": 1320
   }
  },
  "errors": []
