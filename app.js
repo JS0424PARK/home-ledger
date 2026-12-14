@@ -452,7 +452,7 @@ function accountCard(a, v) {
       </div>
     </button>`;
   }
-  if (cash > 0 || !rows.length) h += `<div class="hc"><span>예수금</span><b>${won(cash)}</b></div>`;
+  if (cash > 0 || !rows.length) h += `<div class="hc"><span>예수금${S.data.cash[a.id]?.estimated ? ' <em class="est">추정</em>' : ''}</span><b>${won(cash)}</b></div>`;
   if (a.info?.length) h += `<details class="info"><summary>계좌 정보</summary><ul>${a.info.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>`;
   return h + '</section>';
 }
@@ -605,7 +605,7 @@ function recordsCard() {
       const what = h ? `${h.short}${t.qty ? ` ${fmt(t.qty)}주` : ''}` : '';
       const head = t.title ? esc(t.title) : `${TX[t.type] || t.type}${what ? ` · ${esc(what)}` : ''}`;
       const tag = t.title ? `${TX[t.type] || t.type} · ` : '';
-      return `<div class="list-row"><div><b>${head}</b><div class="card-s">${md(t.date)} · ${person(ownerOfTx(t))?.short || ''} · ${tag}${esc(t.memo || '')}</div></div><b class="num">${t.amount != null ? won(t.amount) : ''}</b></div>`;
+      return `<div class="list-row"><div><b>${head}</b><div class="card-s">${t.approx ? `${+t.date.slice(5, 7)}월` : md(t.date)} · ${person(ownerOfTx(t))?.short || ''} · ${tag}${esc(t.memo || '')}</div></div><b class="num">${t.amount != null ? won(t.amount) : ''}</b></div>`;
     }).join('')
     : '<p class="empty">아직 기록이 없어요. 매수·매도·입금은 채팅으로 알려주시면 반영할게요.</p>';
   return `<section class="card"><div class="card-h"><span class="card-t">최근 기록</span></div>${body}</section>`;
