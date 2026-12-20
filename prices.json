@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:26:47.458Z",
+ "updated": "2026-12-20T13:36:31.250Z",
  "fx": {
   "USDKRW": {
    "price": 1345,
@@ -81,7 +81,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   "379810": {
    "currency": "KRW",
@@ -116,7 +116,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   "458730": {
    "currency": "KRW",
@@ -215,7 +215,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   "480040": {
    "currency": "KRW",
@@ -318,7 +318,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   "GOOGL": {
    "currency": "USD",
@@ -357,7 +357,7 @@
     }
    ],
    "src": "Yahoo Finance",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   }
  },
  "monthEnd": {
